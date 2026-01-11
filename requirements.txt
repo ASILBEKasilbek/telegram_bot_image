@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+pillow
+pandas
+openpyxl
+lxml
